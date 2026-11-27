@@ -1,11 +1,47 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ro">
   <head>
-    <title>Elit Photography&mdash; Onepage Website Template by Colorlib</title>
+    <title>Bucharest Bonsai Association &mdash; Asociația de bonsai din București</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  
-    <link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,700,900|Oswald:400,700" rel="stylesheet">
+    <meta name="description" content="Bucharest Bonsai Association – comunitatea pasionaților de bonsai din București. Ateliere, demonstrații, expoziția Bucharest Bonsai Show, îngrijire, replantare și consultanță bonsai.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://bucharestbonsaiassociation.ro/">
+
+    <!-- Previzualizare la distribuire (Facebook, WhatsApp etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bucharest Bonsai Association">
+    <meta property="og:locale" content="ro_RO">
+    <meta property="og:title" content="Bucharest Bonsai Association – Comunitatea bonsai din București">
+    <meta property="og:description" content="Ateliere, demonstrații și expoziții de bonsai în București. Alătură-te comunității noastre!">
+    <meta property="og:url" content="https://bucharestbonsaiassociation.ro/">
+    <meta property="og:image" content="https://bucharestbonsaiassociation.ro/images/og-bba.jpg">
+
+    <!-- Date structurate pentru Google (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Bucharest Bonsai Association",
+      "alternateName": "BBA",
+      "url": "https://bucharestbonsaiassociation.ro/",
+      "logo": "https://bucharestbonsaiassociation.ro/images/logo_bba.jpg",
+      "legalName": "Asociația Bucharest Bonsai Association",
+      "taxID": "49973449",
+      "foundingDate": "2024",
+      "email": "bucharestbonsaishow@gmail.com",
+      "telephone": "+40720516026",
+      "description": "Comunitatea pasionaților de bonsai din București: ateliere, demonstrații publice și expoziția anuală Bucharest Bonsai Show.",
+      "areaServed": { "@type": "City", "name": "București" },
+      "address": { "@type": "PostalAddress", "streetAddress": "Str. Nuferilor nr. 94, sat Cătunu", "addressLocality": "Cornești", "addressRegion": "Dâmbovița", "addressCountry": "RO" },
+      "sameAs": [
+        "https://www.facebook.com/BucharestBonsaiAssociation",
+        "https://www.instagram.com/bucharestbonsaiassociation/"
+      ]
+    }
+    </script>
+
+    <link rel="stylesheet" href="fonts/google/fonts.css">
     
     <link rel="stylesheet" href="fonts/icomoon/style.css">
 
@@ -34,14 +70,22 @@
       .gallery-fade { animation: galleryFade .5s ease both; }
       @keyframes galleryFade { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: none; } }
       #gallery-pagination { margin-top: 30px; }
+      .blog-entry h3 { font-size: 24px; }
+      .blog-entry h3 a { color: #fff; }
+      #subject option { color: #000; }
       #section-blog .blog-entry .img-wrap img { width: 100%; aspect-ratio: 5 / 4; object-fit: cover; }
-      @media (min-width: 992px) { .main-content .photos .photo-item img { height: auto; aspect-ratio: 1 / 1; } }
+      /* Galerie: 3 pe rând, pătrate, pe toate ecranele (ca pe Instagram) */
+      .main-content .photos .photo-item img { height: auto; aspect-ratio: 1 / 1; }
+      @media (max-width: 991.98px) { .main-content .photos .photo-item img { margin-bottom: 0; } #gallery-grid > div { padding: 1.5px; } }
       /* Telefon/tabletă: toate secțiunile pe toată lățimea, ca Acasă; textul păstrează 15px față de margine */
       @media (max-width: 991.98px) {
         .main-content .container-fluid { padding-left: 0; padding-right: 0; }
         .main-content .container-fluid > .row, #section-home .row { margin-left: 0; margin-right: 0; }
         .main-content .site-section > .container, #section-home .row > div { padding-left: 15px; padding-right: 15px; }
       }
+      .footer-social { display: flex; justify-content: center; gap: 20px; margin: 0; padding: 0; }
+      .footer-social a { font-size: 22px; color: #fff; }
+      .footer-social a:hover { color: #df0e62; }
     </style>
 
   </head>
@@ -119,9 +163,9 @@
           <div class="row justify-content-center">
             <div class="col-md-8">
               <h2 class="heading text-uppercase text-white">Despre Noi</h2>
-              <figure class="mb-5" data-aos="fade-up"><img src="images/echipa_bba.webp" alt="Membrii Bucharest Bonsai Association" class="img-fluid w-100 rounded"></figure>
+              <!-- POZĂ ECHIPĂ: se pune aici poza nouă (cea veche: images/echipa_bba.webp) -->
               <div data-aos="fade-up"  data-aos-delay="100">
-              <h2 class="text-white">Prezentare BBA</h2>
+              <h3 class="h2 text-white">Prezentare BBA</h3>
               <p>Arta bonsai a fost, ani la rând, o prezență discretă și fragmentată în România. Pasionații lucrau izolat, iar publicul larg nu avea ocazia să vadă lucrări de calitate sau să înțeleagă procesul prin care poți obține un copac în miniatură.</p>
               <p>Din dorința de a crea un spațiu de exprimare profesionist și de a cultiva un dialog autentic cu publicul, în anul 2018 am organizat prima ediție a expoziției noastre. A fost un moment definitoriu, un prim efort colectiv de a demonstra că bonsai este o artă contemporană, vie, ce merită o platformă de prezentare la standarde înalte. Succesul constant al fiecărei ediții a confirmat maturizarea grupului și necesitatea unei organizări formale.</p>
               <p>Astfel, în anul 2024, înființarea Bucharest Bonsai Association (BBA) a reprezentat o consolidare firească a unei comunități care colabora deja de câțiva ani.</p>
@@ -161,7 +205,7 @@
                   <div class="d-md-flex d-block blog-entry align-items-start">
                     <div class="mr-0 mr-md-5 mb-3 img-wrap"><a href="voluntariat_gradina_botanica_2026.html"><img src="images/voluntariat-2026/voluntariat-eveniment.jpg" alt="Roll-up Bucharest Bonsai Association în Grădina Botanică, lângă un arbore cu frunziș roșu de toamnă" class="img-fluid"></a></div>
                     <div>
-                      <h2 class="mt-0 mb-2"><a href="voluntariat_gradina_botanica_2026.html">Voluntariat Grădina Botanică „D. Brândză”</a></h2>
+                      <h3 class="mt-0 mb-2"><a href="voluntariat_gradina_botanica_2026.html">Voluntariat Grădina Botanică „D. Brândză”</a></h3>
                       <div class="meta mb-3"><a href="voluntariat_gradina_botanica_2026.html">Voluntariat</a> &middot; Grădina Botanică „Dimitrie Brândză”</div>
                       <p>De la lumea mică a bonsailor, la lumea mare a grădinii botanice. Echipa Bucharest Bonsai Association a revenit în Grădina Botanică „Dimitrie Brândză”, locul unde găsim mereu inspirație, pentru o zi de voluntariat printre frunze și alei. <a href="voluntariat_gradina_botanica_2026.html">... citește mai mult</a></p>
                     </div>
@@ -172,7 +216,7 @@
                   <div class="d-md-flex d-block blog-entry align-items-start">
                     <div class="mr-0 mr-md-5 mb-3 img-wrap"><a href="ototo_atelier_2026.html"><img src="images/ototo-2026/ototo-11.webp" alt="Bonsai ulm pe masa de lucru a atelierului de la Ototo" class="img-fluid"></a></div>
                     <div>
-                      <h2 class="mt-0 mb-2"><a href="ototo_atelier_2026.html">Recapitulare Workshop Bonsai – Ototo</a></h2>
+                      <h3 class="mt-0 mb-2"><a href="ototo_atelier_2026.html">Recapitulare Workshop Bonsai – Ototo</a></h3>
                       <div class="meta mb-3"><a href="ototo_atelier_2026.html">25 octombrie 2026</a> &middot; Recapitulare atelier</div>
                       <p>Încă o dată ne-am întors într-un loc în care ne simțim ca acasă! Am vorbit despre vasele de bonsai, am făcut demonstrații de tundere și stilizare pe un Celtis australis, legare cu rafie și sârmă <a href="ototo_atelier_2026.html">... citește mai mult</a></p>
                     </div>
@@ -183,7 +227,7 @@
                   <div class="d-md-flex d-block blog-entry align-items-start">
                     <div class="mr-0 mr-md-5 mb-3 img-wrap"><a href="ototo_invitatie_2026.html"><img src="images/ototo-invitatie-2026/afis.webp" alt="Afiș Bonsai Workshop la Ototo Japanese Fest" class="img-fluid"></a></div>
                     <div>
-                      <h2 class="mt-0 mb-2"><a href="ototo_invitatie_2026.html">Bonsai la Ototo Japanese Fest</a></h2>
+                      <h3 class="mt-0 mb-2"><a href="ototo_invitatie_2026.html">Bonsai la Ototo Japanese Fest</a></h3>
                       <div class="meta mb-3"><a href="ototo_invitatie_2026.html">23 octombrie 2026</a>, ora 18:00 &middot; Ototo Victoriei</div>
                       <p>Un ceai, o cafea bună și un strop de răbdare tipic japoneză. În cadrul Ototo Japanese Fest ne întâlnim la o discuție relaxantă despre arta bonsai, cu demonstrații live de stilizare pe Ienupăr Shimpaku, Zelkova și Arțar japonez. <a href="ototo_invitatie_2026.html">... citește mai mult</a></p>
                     </div>
@@ -192,9 +236,9 @@
 
                 <div class="col-md-12 mb-4 event-item" data-aos="fade-up">
                   <div class="d-md-flex d-block blog-entry align-items-start">
-                    <div class="mr-0 mr-md-5 mb-3 img-wrap"><a href="primavara_in_plina_toamna_2026.html"><img src="images/Atelier%202.png" alt="Primăvară în plină toamnă" class="img-fluid"></a></div>
+                    <div class="mr-0 mr-md-5 mb-3 img-wrap"><a href="primavara_in_plina_toamna_2026.html"><img src="images/Atelier%202.jpg" alt="Primăvară în plină toamnă" class="img-fluid"></a></div>
                     <div>
-                      <h2 class="mt-0 mb-2"><a href="primavara_in_plina_toamna_2026.html">Primăvară în plină toamnă</a></h2>
+                      <h3 class="mt-0 mb-2"><a href="primavara_in_plina_toamna_2026.html">Primăvară în plină toamnă</a></h3>
                       <div class="meta mb-3"><a href="primavara_in_plina_toamna_2026.html">25 septembrie 2026</a> &middot; Din grădinile noastre</div>
                       <p>Nu știm la voi cum e, dar în grădinile noastre a venit primăvara! Ulmi în plină înflorire, arțari care scot frunze noi, lagerstroemia, azalee, hibiscus și rodii care nu vor să știe că afară este toamnă. <a href="primavara_in_plina_toamna_2026.html">... citește mai mult</a></p>
                     </div>
@@ -203,9 +247,9 @@
 
                 <div class="col-md-12 mb-4 event-item" data-aos="fade-up">
                   <div class="d-md-flex d-block blog-entry align-items-start">
-                    <div class="mr-0 mr-md-5 mb-3 img-wrap"><a href="atelier_august_2026.html"><img src="images/Atelier%201.png" alt="Atelier de august: ultima tundere a sezonului" class="img-fluid"></a></div>
+                    <div class="mr-0 mr-md-5 mb-3 img-wrap"><a href="atelier_august_2026.html"><img src="images/Atelier%201.jpg" alt="Atelier de august: ultima tundere a sezonului" class="img-fluid"></a></div>
                     <div>
-                      <h2 class="mt-0 mb-2"><a href="atelier_august_2026.html">Atelier de august: ultima tundere a sezonului</a></h2>
+                      <h3 class="mt-0 mb-2"><a href="atelier_august_2026.html">Atelier de august: ultima tundere a sezonului</a></h3>
                       <div class="meta mb-3"><a href="atelier_august_2026.html">3 septembrie 2026</a> &middot; Atelier</div>
                       <p>August este o lună aparte în calendarul lucrărilor la bonsai. La ultimul atelier, ulmii și arțarii au avut un loc special pe mese: am făcut ultima tundere în vegetație a sezonului, ca lumina să ajungă în interiorul coroanei și să protejăm ramificațiile fine. <a href="atelier_august_2026.html">... citește mai mult</a></p>
                     </div>
@@ -256,7 +300,12 @@
                       
                       <div class="col-md-12">
                         <label class="text-white" for="subject">Subiect</label> 
-                        <input type="text" id="subject" name="subiect" class="form-control">
+                        <select id="subject" name="subiect" class="form-control">
+                          <option value="Înscriere atelier">Înscriere atelier</option>
+                          <option value="Îngrijire / replantare">Îngrijire / replantare</option>
+                          <option value="Alăturare comunitate">Alăturare comunitate</option>
+                          <option value="Altceva">Altceva</option>
+                        </select>
                       </div>
                     </div>
 
@@ -271,6 +320,7 @@
                       <div class="col-md-12">
                         <input type="submit" value="Trimite mesajul" class="btn btn-primary btn-md text-white">
                         <p id="contact-status" class="mt-3 mb-0" role="status" aria-live="polite"></p>
+                        <p class="mt-3 mb-0 small">Trimițând mesajul, confirmi că ai citit <a href="politica-confidentialitate.html">Politica de confidențialitate</a>.</p>
                       </div>
                     </div>
 
@@ -284,6 +334,11 @@
 
       <div class="row justify-content-center">
         <div class="col-md-12 text-center py-5">
+          <ul class="footer-social list-unstyled mb-3">
+            <li><a href="https://www.facebook.com/BucharestBonsaiAssociation" target="_blank" rel="noopener" aria-label="Facebook"><span class="icon-facebook"></span></a></li>
+            <li><a href="https://www.instagram.com/bucharestbonsaiassociation/" target="_blank" rel="noopener" aria-label="Instagram"><span class="icon-instagram"></span></a></li>
+          </ul>
+          <p class="mb-3"><a href="politica-confidentialitate.html">Politica de confidențialitate</a> &nbsp;&middot;&nbsp; <a href="contacteaza-ne.html">Contactează-ne</a></p>
           <p>
             <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
             Copyright &copy;<script>document.write(new Date().getFullYear());</script> Bucharest Bonsai Association. All rights reserved | This template is made with <i class="icon-heart text-danger" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank" >Colorlib</a>

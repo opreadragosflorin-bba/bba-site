@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta name="description" content="Echipa Bucharest Bonsai Association a revenit în Grădina Botanică „Dimitrie Brândză” pentru o acțiune de voluntariat: am strâns frunzele și am îngrijit aleile, în spiritul Wabi-Sabi.">
 
-    <link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,700,900|Oswald:400,700" rel="stylesheet">
+    <link rel="stylesheet" href="fonts/google/fonts.css">
 
     <link rel="stylesheet" href="fonts/icomoon/style.css">
 
@@ -34,6 +34,11 @@
       .articol-text p { font-size: 1.05rem; line-height: 1.8; }
       .articol-foto img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; transition: opacity .3s; }
       .articol-foto a:hover img { opacity: .8; }
+      .footer-social { display: flex; justify-content: center; gap: 20px; margin: 0; padding: 0; }
+      .footer-social a { font-size: 22px; color: #fff; }
+      .footer-social a:hover { color: #df0e62; }
+      /* Telefon/tabletă: 3 poze pe rând, spații mici (ca pe Instagram) */
+      @media (max-width: 991.98px) { .articol-foto > div, .activitati-foto > div { padding: 1.5px; margin-bottom: 0 !important; } .articol-foto img, .activitati-foto img { border-radius: 0 !important; } }
     </style>
 
   </head>
@@ -108,18 +113,18 @@
             <div class="col-md-10">
               <h2 class="heading text-uppercase text-white">Fotografii</h2>
               <div class="row articol-foto">
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up"><a href="images/voluntariat-2026/voluntariat-01.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-01.webp" alt="Greble sprijinite de o bancă în Grădina Botanică, gata de lucru" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100"><a href="images/voluntariat-2026/voluntariat-02.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-02.webp" alt="Alee acoperită de frunze uscate înainte de curățenie" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200"><a href="images/voluntariat-2026/voluntariat-03.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-03.webp" alt="Strat gros de frunze sub copaci, lângă sera grădinii" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up"><a href="images/voluntariat-2026/voluntariat-04.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-04.webp" alt="Roll-up Bucharest Bonsai Association lângă un arbore cu frunziș roșu de toamnă" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100"><a href="images/voluntariat-2026/voluntariat-05.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-05.webp" alt="Membri BBA greblând frunzele printre copaci" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200"><a href="images/voluntariat-2026/voluntariat-06.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-06.webp" alt="Voluntari BBA strângând frunzele cu grebla" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up"><a href="images/voluntariat-2026/voluntariat-07.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-07.webp" alt="Voluntari BBA umplând un sac cu frunze" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100"><a href="images/voluntariat-2026/voluntariat-08.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-08.webp" alt="Voluntari BBA pregătind sacii pentru frunze" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200"><a href="images/voluntariat-2026/voluntariat-09.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-09.webp" alt="Echipa Bucharest Bonsai Association cu greblele, lângă roll-up" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up"><a href="images/voluntariat-2026/voluntariat-10.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-10.webp" alt="Echipa BBA în Grădina Botanică, sub arborele cu frunziș roșu" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100"><a href="images/voluntariat-2026/voluntariat-11.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-11.webp" alt="Zona curățată de frunze după acțiunea de voluntariat" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200"><a href="images/voluntariat-2026/voluntariat-12.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-12.webp" alt="Sacii cu frunze strânse de echipa BBA" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up"><a href="images/voluntariat-2026/voluntariat-01.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-01.webp" alt="Greble sprijinite de o bancă în Grădina Botanică, gata de lucru" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up" data-aos-delay="100"><a href="images/voluntariat-2026/voluntariat-02.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-02.webp" alt="Alee acoperită de frunze uscate înainte de curățenie" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up" data-aos-delay="200"><a href="images/voluntariat-2026/voluntariat-03.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-03.webp" alt="Strat gros de frunze sub copaci, lângă sera grădinii" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up"><a href="images/voluntariat-2026/voluntariat-04.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-04.webp" alt="Roll-up Bucharest Bonsai Association lângă un arbore cu frunziș roșu de toamnă" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up" data-aos-delay="100"><a href="images/voluntariat-2026/voluntariat-05.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-05.webp" alt="Membri BBA greblând frunzele printre copaci" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up" data-aos-delay="200"><a href="images/voluntariat-2026/voluntariat-06.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-06.webp" alt="Voluntari BBA strângând frunzele cu grebla" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up"><a href="images/voluntariat-2026/voluntariat-07.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-07.webp" alt="Voluntari BBA umplând un sac cu frunze" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up" data-aos-delay="100"><a href="images/voluntariat-2026/voluntariat-08.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-08.webp" alt="Voluntari BBA pregătind sacii pentru frunze" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up" data-aos-delay="200"><a href="images/voluntariat-2026/voluntariat-09.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-09.webp" alt="Echipa Bucharest Bonsai Association cu greblele, lângă roll-up" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up"><a href="images/voluntariat-2026/voluntariat-10.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-10.webp" alt="Echipa BBA în Grădina Botanică, sub arborele cu frunziș roșu" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up" data-aos-delay="100"><a href="images/voluntariat-2026/voluntariat-11.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-11.webp" alt="Zona curățată de frunze după acțiunea de voluntariat" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up" data-aos-delay="200"><a href="images/voluntariat-2026/voluntariat-12.webp" data-fancybox="voluntariat"><img src="images/voluntariat-2026/voluntariat-12.webp" alt="Sacii cu frunze strânse de echipa BBA" class="img-fluid rounded" loading="lazy"></a></div>
               </div>
             </div>
           </div>
@@ -140,6 +145,11 @@
 
       <div class="row justify-content-center">
         <div class="col-md-12 text-center py-5">
+          <ul class="footer-social list-unstyled mb-3">
+            <li><a href="https://www.facebook.com/BucharestBonsaiAssociation" target="_blank" rel="noopener" aria-label="Facebook"><span class="icon-facebook"></span></a></li>
+            <li><a href="https://www.instagram.com/bucharestbonsaiassociation/" target="_blank" rel="noopener" aria-label="Instagram"><span class="icon-instagram"></span></a></li>
+          </ul>
+          <p class="mb-3"><a href="politica-confidentialitate.html">Politica de confidențialitate</a> &nbsp;&middot;&nbsp; <a href="contacteaza-ne.html">Contactează-ne</a></p>
           <p>
             <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
             Copyright &copy;<script>document.write(new Date().getFullYear());</script> Bucharest Bonsai Association. All rights reserved | This template is made with <i class="icon-heart text-danger" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank" >Colorlib</a>

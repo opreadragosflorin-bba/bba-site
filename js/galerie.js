@@ -27,7 +27,7 @@ jQuery(function($) {
 
     poze.slice(start, start + POZE_PE_PAGINA).forEach(function(src, i) {
       html +=
-        '<div class="col-6 col-md-6 col-lg-4 gallery-fade">' +
+        '<div class="col-4 gallery-fade">' +
           '<a href="' + src + '" class="d-block photo-item" data-index="' + (start + i) + '">' +
             '<img src="' + src + '" alt="' + ALT_POZA + '" class="img-fluid" loading="lazy">' +
             '<div class="photo-text-more"><span class="icon icon-search"></span></div>' +

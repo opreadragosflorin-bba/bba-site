@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta name="description" content="Povestea Bucharest Bonsai Association: de la prima expoziție din 2018 la înființarea asociației în 2024. Misiunea noastră și ce putem oferi.">
 
-    <link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,700,900|Oswald:400,700" rel="stylesheet">
+    <link rel="stylesheet" href="fonts/google/fonts.css">
 
     <link rel="stylesheet" href="fonts/icomoon/style.css">
 
@@ -35,6 +35,11 @@
       .activitati-foto img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; transition: opacity .3s; }
       .activitati-foto a:hover img { opacity: .8; }
       .foto-portret img { aspect-ratio: 3 / 4; }
+      .footer-social { display: flex; justify-content: center; gap: 20px; margin: 0; padding: 0; }
+      .footer-social a { font-size: 22px; color: #fff; }
+      .footer-social a:hover { color: #df0e62; }
+      /* Telefon/tabletă: 3 poze pe rând, spații mici (ca pe Instagram) */
+      @media (max-width: 991.98px) { .articol-foto > div, .activitati-foto > div { padding: 1.5px; margin-bottom: 0 !important; } .articol-foto img, .activitati-foto img { border-radius: 0 !important; } }
     </style>
 
   </head>
@@ -110,7 +115,7 @@
           <div class="row justify-content-center">
             <div class="col-md-8 despre-text">
               <h2 class="heading text-uppercase text-white">Comunitate BBA</h2>
-              <figure class="mb-5" data-aos="fade-up"><img src="images/echipa_bba.webp" alt="Comunitatea Bucharest Bonsai Association" class="img-fluid w-100 rounded"></figure>
+              <!-- POZĂ COMUNITATE: se pune aici poza nouă (cea veche: images/echipa_bba.webp) -->
               <div data-aos="fade-up">
                 <p>BBA nu este o organizație rigidă, ci o comunitate vie. Suntem ingineri, arhitecți, corporatiști, studenți sau antreprenori care au descoperit că au ceva în comun: pasiunea pentru detaliu și respectul pentru ritmul naturii.</p>
                 <p>Ceea ce ne definește este modul în care circulă cunoașterea. În Asociație învățăm unii de la alții fără ierarhii inutile. Credem că orice întrebare este un prilej de învățare pentru întregul grup, nu doar pentru cel care o rostește. Un tânăr de 20 de ani poate aduce o viziune proaspătă și curajoasă, în timp ce un membru cu experiență oferă rigoarea tehnică șlefuită în ani de studiu.</p>
@@ -135,12 +140,12 @@
                 <p>Ieșim constant în spațiul public pentru a arăta că arta bonsai este accesibilă. Prin demonstrații live în cafenele sau grădini urbane an de an, am validat interesul uriaș al publicului larg pentru acest domeniu. Aceste evenimente sunt puntea noastră de legătură cu orașul, transformând privitorii curioși în viitori practicanți.</p>
               </div>
               <div class="row activitati-foto mt-5">
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up"><a href="images/despre/activitati-1.webp" data-fancybox="activitati"><img src="images/despre/activitati-1.webp" alt="Demonstrație de stilizare bonsai la un atelier BBA" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100"><a href="images/despre/activitati-2.webp" data-fancybox="activitati"><img src="images/despre/activitati-2.webp" alt="Unelte de bonsai pregătite pentru atelier" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200"><a href="images/despre/activitati-3.webp" data-fancybox="activitati"><img src="images/despre/activitati-3.webp" alt="Membri BBA lucrând la un bonsai în grădină" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up"><a href="images/despre/activitati-4.png" data-fancybox="activitati"><img src="images/despre/activitati-4.png" alt="Atelier de tundere în aer liber" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100"><a href="images/despre/activitati-5.png" data-fancybox="activitati"><img src="images/despre/activitati-5.png" alt="Demonstrație live de bonsai într-o cafenea" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200"><a href="images/despre/activitati-6.webp" data-fancybox="activitati"><img src="images/despre/activitati-6.webp" alt="Demonstrație de stilizare bonsai la Ototo matcha bar" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up"><a href="images/despre/activitati-1.webp" data-fancybox="activitati"><img src="images/despre/activitati-1.webp" alt="Demonstrație de stilizare bonsai la un atelier BBA" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up" data-aos-delay="100"><a href="images/despre/activitati-2.webp" data-fancybox="activitati"><img src="images/despre/activitati-2.webp" alt="Unelte de bonsai pregătite pentru atelier" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up" data-aos-delay="200"><a href="images/despre/activitati-3.webp" data-fancybox="activitati"><img src="images/despre/activitati-3.webp" alt="Membri BBA lucrând la un bonsai în grădină" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up"><a href="images/despre/activitati-4.jpg" data-fancybox="activitati"><img src="images/despre/activitati-4.jpg" alt="Atelier de tundere în aer liber" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up" data-aos-delay="100"><a href="images/despre/activitati-5.jpg" data-fancybox="activitati"><img src="images/despre/activitati-5.jpg" alt="Demonstrație live de bonsai într-o cafenea" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up" data-aos-delay="200"><a href="images/despre/activitati-6.webp" data-fancybox="activitati"><img src="images/despre/activitati-6.webp" alt="Demonstrație de stilizare bonsai la Ototo matcha bar" class="img-fluid rounded" loading="lazy"></a></div>
               </div>
             </div>
           </div>
@@ -159,9 +164,9 @@
                 <p>Edițiile Bucharest Bonsai Show sunt găzduite, prin tradiție, de Grădina Botanică „Dimitrie Brandza” a Universității din București, un spațiu consacrat cercetării și conservării patrimoniului vegetal, unde an de an câteva mii de vizitatori ne trec pragul entuziasmați.</p>
               </div>
               <div class="row activitati-foto mt-5">
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up"><a href="images/despre/bbs-1.png" data-fancybox="bbs"><img src="images/despre/bbs-1.png" alt="Bonsai mic ținut în palmă în sala expoziției Bucharest Bonsai Show" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100"><a href="images/despre/bbs-2.png" data-fancybox="bbs"><img src="images/despre/bbs-2.png" alt="Vizitatori admirând exemplarele expuse la Bucharest Bonsai Show" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200"><a href="images/despre/bbs-3.png" data-fancybox="bbs"><img src="images/despre/bbs-3.png" alt="Vizitatoare fotografiind o azalee bonsai înflorită la Bucharest Bonsai Show" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up"><a href="images/despre/bbs-1.jpg" data-fancybox="bbs"><img src="images/despre/bbs-1.jpg" alt="Bonsai mic ținut în palmă în sala expoziției Bucharest Bonsai Show" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up" data-aos-delay="100"><a href="images/despre/bbs-2.jpg" data-fancybox="bbs"><img src="images/despre/bbs-2.jpg" alt="Vizitatori admirând exemplarele expuse la Bucharest Bonsai Show" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up" data-aos-delay="200"><a href="images/despre/bbs-3.jpg" data-fancybox="bbs"><img src="images/despre/bbs-3.jpg" alt="Vizitatoare fotografiind o azalee bonsai înflorită la Bucharest Bonsai Show" class="img-fluid rounded" loading="lazy"></a></div>
               </div>
               <div class="mt-4" data-aos="fade-up">
                 <p>Expoziția de bază constă într-o selecție de peste 80 de arbori din diverse specii, atât autohtone, cât și exotice, care ilustrează diversitatea formelor unor copaci bătrâni din natură, păstrând standardele de estetică specifice acestei arte.</p>
@@ -170,12 +175,12 @@
                 <p>Evenimentul promovează o abordare responsabilă față de natură și încurajează dezvoltarea unei comunități de pasionați capabili să perpetueze această veche tradiție, dar într-un cadru contemporan.</p>
               </div>
               <div class="row activitati-foto foto-portret mt-5">
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up"><a href="images/despre/bbs-4.png" data-fancybox="bbs"><img src="images/despre/bbs-4.png" alt="Vizitatoare fotografiind exemplarele expuse la Bucharest Bonsai Show" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100"><a href="images/despre/bbs-5.png" data-fancybox="bbs"><img src="images/despre/bbs-5.png" alt="Membru BBA discutând cu un vizitator la Bucharest Bonsai Show" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200"><a href="images/despre/bbs-6.webp" data-fancybox="bbs"><img src="images/despre/bbs-6.webp" alt="Bonsai foios cu trunchi gros, expus la Bucharest Bonsai Show" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up"><a href="images/despre/bbs-7.webp" data-fancybox="bbs"><img src="images/despre/bbs-7.webp" alt="Bonsai mic în ghiveci albastru, pe suport de lemn" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100"><a href="images/despre/bbs-8.webp" data-fancybox="bbs"><img src="images/despre/bbs-8.webp" alt="Bonsai ficus cu rădăcini aeriene, pe placă de piatră" class="img-fluid rounded" loading="lazy"></a></div>
-                <div class="col-6 col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200"><a href="images/despre/bbs-9.webp" data-fancybox="bbs"><img src="images/despre/bbs-9.webp" alt="Compoziție bonsai de tip pădure, cu mai mulți arbori" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up"><a href="images/despre/bbs-4.jpg" data-fancybox="bbs"><img src="images/despre/bbs-4.jpg" alt="Vizitatoare fotografiind exemplarele expuse la Bucharest Bonsai Show" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up" data-aos-delay="100"><a href="images/despre/bbs-5.jpg" data-fancybox="bbs"><img src="images/despre/bbs-5.jpg" alt="Membru BBA discutând cu un vizitator la Bucharest Bonsai Show" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up" data-aos-delay="200"><a href="images/despre/bbs-6.webp" data-fancybox="bbs"><img src="images/despre/bbs-6.webp" alt="Bonsai foios cu trunchi gros, expus la Bucharest Bonsai Show" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up"><a href="images/despre/bbs-7.webp" data-fancybox="bbs"><img src="images/despre/bbs-7.webp" alt="Bonsai mic în ghiveci albastru, pe suport de lemn" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up" data-aos-delay="100"><a href="images/despre/bbs-8.webp" data-fancybox="bbs"><img src="images/despre/bbs-8.webp" alt="Bonsai ficus cu rădăcini aeriene, pe placă de piatră" class="img-fluid rounded" loading="lazy"></a></div>
+                <div class="col-4 mb-4" data-aos="fade-up" data-aos-delay="200"><a href="images/despre/bbs-9.webp" data-fancybox="bbs"><img src="images/despre/bbs-9.webp" alt="Compoziție bonsai de tip pădure, cu mai mulți arbori" class="img-fluid rounded" loading="lazy"></a></div>
               </div>
             </div>
           </div>
@@ -223,6 +228,11 @@
 
       <div class="row justify-content-center">
         <div class="col-md-12 text-center py-5">
+          <ul class="footer-social list-unstyled mb-3">
+            <li><a href="https://www.facebook.com/BucharestBonsaiAssociation" target="_blank" rel="noopener" aria-label="Facebook"><span class="icon-facebook"></span></a></li>
+            <li><a href="https://www.instagram.com/bucharestbonsaiassociation/" target="_blank" rel="noopener" aria-label="Instagram"><span class="icon-instagram"></span></a></li>
+          </ul>
+          <p class="mb-3"><a href="politica-confidentialitate.html">Politica de confidențialitate</a> &nbsp;&middot;&nbsp; <a href="contacteaza-ne.html">Contactează-ne</a></p>
           <p>
             <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
             Copyright &copy;<script>document.write(new Date().getFullYear());</script> Bucharest Bonsai Association. All rights reserved | This template is made with <i class="icon-heart text-danger" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank" >Colorlib</a>

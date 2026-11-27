@@ -2,9 +2,9 @@
 //  LISTA POZELOR DIN GALERIE
 // ---------------------------------------------------------------------
 //  Cum adaugi o poză nouă:
-//    1. Pune poza în folderul "images/galerie".
+//    1. Pune poza (micșorată la ~1600px) în folderul "images/galerie/pagina-1".
 //    2. Scrie numele ei pe un rând nou, SUS, imediat sub "var POZE_GALERIE = [".
-//       Exemplu:  "images/galerie/img 23.jpg",
+//       Exemplu:  "images/galerie/pagina-1/5.1.jpg",
 //
 //  - Prima poză din listă = prima poză din galerie (cele mai noi sus).
 //  - La fiecare 21 de poze se face automat o pagină nouă.
@@ -12,28 +12,25 @@
 // =====================================================================
 
 var POZE_GALERIE = [
-  "images/galerie/img 1.jpg",
-  "images/galerie/img 2.jpg",
-  "images/galerie/img 3.jpg",
-  "images/galerie/img 4.jpg",
-  "images/galerie/img 5.jpg",
-  "images/galerie/img 6.jpg",
-  "images/galerie/img 7.jpg",
-  "images/galerie/img 8.jpg",
-  "images/galerie/img 9.jpg",
-  "images/galerie/img 10.jpg",
-  "images/galerie/img 11.jpg",
-  "images/galerie/img 12.jpg",
-  "images/galerie/img 13.jpg",
-  "images/galerie/img 14.jpg",
-  "images/galerie/img 15.jpg",
-  "images/galerie/img 16.jpg",
-  "images/galerie/img 17.jpg",
-  "images/galerie/img 18.jpg",
-  "images/galerie/img 19.jpg",
-  "images/galerie/img 20.jpg",
-  "images/galerie/img 21.jpg",
-  "images/galerie/Imagine 1.png",
-  "images/galerie/Imagine 2.png",
-  "images/galerie/img 22.jpg",
+  "images/galerie/pagina-1/1.1.jpg",
+  "images/galerie/pagina-1/1.2.jpg",
+  "images/galerie/pagina-1/1.3.jpg",
+  "images/galerie/pagina-1/1.4.jpg",
+  "images/galerie/pagina-1/1.5.jpg",
+  "images/galerie/pagina-1/1.6.jpg",
+  "images/galerie/pagina-1/2.1.jpg",
+  "images/galerie/pagina-1/2.2.jpg",
+  "images/galerie/pagina-1/2.3.jpg",
+  "images/galerie/pagina-1/2.4.jpg",
+  "images/galerie/pagina-1/2.5.jpg",
+  "images/galerie/pagina-1/2.6.jpg",
+  "images/galerie/pagina-1/2.7.jpg",
+  "images/galerie/pagina-1/2.8.jpg",
+  "images/galerie/pagina-1/2.9.jpg",
+  "images/galerie/pagina-1/3.1.jpg",
+  "images/galerie/pagina-1/3.2.jpg",
+  "images/galerie/pagina-1/3.3.jpg",
+  "images/galerie/pagina-1/4.1.jpg",
+  "images/galerie/pagina-1/4.2.jpg",
+  "images/galerie/pagina-1/4.3.jpg",
 ];

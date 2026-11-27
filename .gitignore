@@ -8,3 +8,11 @@ Thumbs.db
 # Surse ale șablonului, nefolosite de site
 scss/
 prepros-6.config
+sablon_BACKUP/
+
+# Originalele mari ale pozelor din galerie (pe site se folosesc cele micșorate din images/galerie/pagina-1)
+images/galerie/prima_pagina/
+# Pozele vechi din galerie, păstrate local
+images/galerie_BACKUP_*/
+images_png_BACKUP/
+faq_BACKUP/
