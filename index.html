@@ -59,6 +59,7 @@
     <link rel="stylesheet" href="css/fancybox.min.css">
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/font-site.css">
 
     <style>
       .site-logo .logo-img { display: block; width: 100%; max-width: 190px; height: auto; }
@@ -66,6 +67,7 @@
       #section-home:before { display: none; }
       #section-home, #section-home .row { height: auto; min-height: 100vh; }
       #section-home .row { padding: 100px 0; }
+      #section-home .hero-moto { font-family: "Nunito Sans", arial, sans-serif; font-weight: 600; font-size: 1.4rem; letter-spacing: .05em; color: #df0e62; margin: -10px 0 40px; }
       #section-home .hero-text p { font-size: 1.1rem; line-height: 1.8; margin-bottom: 1em; }
       .gallery-fade { animation: galleryFade .5s ease both; }
       @keyframes galleryFade { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: none; } }
@@ -74,8 +76,8 @@
       .blog-entry h3 a { color: #fff; }
       #subject option { color: #000; }
       #section-blog .blog-entry .img-wrap img { width: 100%; aspect-ratio: 5 / 4; object-fit: cover; }
-      /* Galerie: 3 pe rând, pătrate, pe toate ecranele (ca pe Instagram) */
-      .main-content .photos .photo-item img { height: auto; aspect-ratio: 1 / 1; }
+      /* Galerie: 3 pe rând, format 3:4 (ca pe Instagram), decupare ancorată jos ca să nu se taie ghiveciul */
+      .main-content .photos .photo-item img { height: auto; aspect-ratio: 3 / 4; object-position: center bottom; }
       @media (max-width: 991.98px) { .main-content .photos .photo-item img { margin-bottom: 0; } #gallery-grid > div { padding: 1.5px; } }
       /* Telefon/tabletă: toate secțiunile pe toată lățimea, ca Acasă; textul păstrează 15px față de margine */
       @media (max-width: 991.98px) {
